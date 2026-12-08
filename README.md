@@ -2,6 +2,8 @@
 
 A fuzzy text search tool for the command line. Pipe any input into `fdr` and interactively filter results in real time.
 
+Inspired by [fzf](https://github.com/junegunn/fzf), but built as coursework for a data structures module: the core data structures (hash table, linked list, min-heap, red-black tree and quicksort) are implemented by hand instead of using STL containers, and the project has no external dependencies.
+
 ![fdr demo](assets/demo.gif)
 
 ## Prerequisites
