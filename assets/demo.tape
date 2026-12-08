@@ -35,6 +35,7 @@ Up
 Sleep 500ms
 Down
 Sleep 700ms
+Screenshot assets/demo.png
 Enter
 Sleep 2s
 
