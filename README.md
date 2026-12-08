@@ -2,6 +2,8 @@
 
 A fuzzy text search tool for the command line. Pipe any input into `fdr` and interactively filter results in real time.
 
+![fdr demo](assets/demo.gif)
+
 ## Prerequisites
 
 - C++17 compatible compiler (GCC 7+, Clang 5+, MSVC 2017+)
